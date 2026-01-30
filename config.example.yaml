@@ -1,0 +1,10 @@
+listen: "0.0.0.0:10080"
+peek_timeout_ms: 200
+max_peek_bytes: 1024
+routes:
+  - match: http
+    backend: "127.0.0.1:8080"
+  - match: tls
+    backend: "127.0.0.1:8443"
+  - match: ssh
+    backend: "127.0.0.1:22"
